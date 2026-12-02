@@ -1,6 +1,6 @@
 public class Task6_4_BankAccountTest {
     public static void main(String[] args) {
-        BankAccount acc = new BankAccount("0123456789", "Nura Hashiru", 5000);
+        BankAccount acc = new BankAccount("0123456789", "Nuhu Patience", 5000);
         System.out.println("Opened   : " + acc);
         acc.deposit(2500);
         System.out.println("Deposit  : " + acc);

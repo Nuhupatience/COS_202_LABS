@@ -1,7 +1,7 @@
 public class Task6_2_StudentTest {
     public static void main(String[] args) {
         Student[] list = {
-            new Student("Nura Hashiru", "CIS/CSC/25/107", 78),
+            new Student("Nuhu Patience", "CIS/CSC/25/106", 78),
             new Student("Aisha Bello", "CIS/CSS/012", 91.5),
             new Student("Musa Danjuma", "CIS/CSS/027", 64),
             new Student("Zainab Yusuf", "CIS/CSS/033", 55),
